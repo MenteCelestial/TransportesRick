@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick Transportes | Soluções em Logística, Mudanças e Carretos</title>
+    <meta name="description" content="Transporte rápido e seguro para suas mudanças, carretos e entregas expressas na Grande São Paulo. Solicite seu orçamento agora!">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                fontFamily: {
+                    sans: ['Roboto', 'sans-serif'],
+                },
+                extend: {
+                    colors: {
+                        rick: {
+                            darkBlue: '#2E3748', // Azul Marinho Profundo (Texto Rick)
+                            lightBlue: '#48BEE2', // Azul Ciano/Celeste (Destaques e CTAs)
+                            glow: '#9CF0FA', // Ciano Pálido (Efeito de brilho)
+                            gray: '#969DA5', // Cinza Metálico (Fundo e ícones secundários)
+                        }
+                    },
+                    backgroundImage: {
+                        // Gradiente ajustado para Azul Marinho e Ciano
+                        'hero-pattern': "linear-gradient(to right bottom, rgba(46, 55, 72, 0.9), rgba(72, 190, 226, 0.7)), url('https://images.unsplash.com/photo-1606185540834-d6e748c55537?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80')",
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 100;
+            animation: pulse-soft 2s infinite;
+        }
+        @keyframes pulse-soft {
+            0%, 100% { transform: scale(1); box-shadow: 0 4px 14px 0 rgba(34, 197, 94, 0.39); }
+            50% { transform: scale(1.05); box-shadow: 0 6px 18px 0 rgba(34, 197, 94, 0.5); }
+        }
+    </style>
+</head>
+<body class="bg-[#F8F9FA] text-gray-800 font-sans">
+
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <i class="fas fa-truck-fast text-rick-lightBlue text-3xl mr-2"></i>
+                    <span class="font-black text-2xl text-rick-darkBlue tracking-tight uppercase">Rick <span class="text-rick-lightBlue">Transportes</span></span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#servicos" class="text-gray-700 hover:text-rick-lightBlue font-medium transition">Serviços</a>
+                    <a href="#diferenciais" class="text-gray-700 hover:text-rick-lightBlue font-medium transition">Por que Nós?</a>
+                    <a href="#contato" class="bg-rick-lightBlue hover:bg-rick-glow text-rick-darkBlue px-6 py-3 rounded-full font-bold transition shadow-md hover:shadow-lg transform hover:-translate-y-0.5 flex items-center">
+                        <i class="fab fa-whatsapp mr-2 text-lg"></i> Pedir Orçamento
+                    </a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="text-gray-700 hover:text-rick-lightBlue focus:outline-none p-2 rounded-md">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200 px-2 pt-2 pb-3 space-y-1 sm:px-3 shadow-lg">
+            <a href="#servicos" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-rick-lightBlue hover:bg-gray-50 transition">Serviços</a>
+            <a href="#diferenciais" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-rick-lightBlue hover:bg-gray-50 transition">Por que Nós?</a>
+            <a href="#contato" class="block w-full text-left px-3 py-2 rounded-md text-base font-bold text-rick-darkBlue bg-rick-lightBlue hover:bg-rick-glow transition flex items-center justify-center">
+                <i class="fab fa-whatsapp mr-2"></i> Pedir Orçamento
+            </a>
+        </div>
+    </nav>
+
+    <section class="relative pt-28 pb-24 lg:pt-40 lg:pb-36 bg-hero-pattern bg-cover bg-center bg-no-repeat">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col-reverse lg:flex-row items-center">
+            <div class="lg:w-1/2 text-center lg:text-left mt-12 lg:mt-0">
+                <span class="inline-block py-1 px-3 rounded-full bg-rick-lightBlue/20 text-rick-glow text-sm font-bold tracking-wider mb-6 border border-rick-lightBlue/50">SOLUÇÕES EM LOGÍSTICA RÁPIDA</span>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-tight mb-6 drop-shadow-md">
+                    Sua Carga no Destino Certo, com <span class="text-rick-lightBlue">Rapidez</span> e <span class="text-rick-glow">Segurança</span>.
+                </h1>
+                <p class="text-lg sm:text-xl text-gray-200 mb-10 max-w-xl mx-auto lg:mx-0 font-medium">
+                    Especialistas em Mudanças, Carretos e Entregas Expressas na Grande São Paulo e Região. Solicite seu orçamento sem compromisso!
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center lg:justify-start space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="https://wa.me/5511963692499?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20transporte." target="_blank" class="bg-rick-lightBlue hover:bg-rick-glow text-rick-darkBlue px-8 py-4 rounded-full font-bold text-lg transition shadow-lg hover:shadow-xl flex items-center justify-center transform hover:-translate-y-1">
+                        <i class="fab fa-whatsapp mr-2 text-2xl"></i> Orçamento Rápido
+                    </a>
+                    <a href="#servicos" class="bg-transparent border-2 border-white hover:bg-white hover:text-rick-darkBlue text-white px-8 py-4 rounded-full font-bold text-lg transition flex items-center justify-center transform hover:-translate-y-1">
+                        Nossos Serviços
+                    </a>
+                </div>
+                <div class="mt-8 text-white flex items-center justify-center lg:justify-start space-x-4">
+                    <div class="flex items-center">
+                        <i class="fas fa-phone-alt mr-2 text-rick-lightBlue"></i>
+                        <span class="font-bold">(11) 96369-2499</span>
+                    </div>
+                    <span class="h-4 w-px bg-gray-400"></span>
+                    <div class="flex items-center">
+                         <i class="fas fa-map-marker-alt mr-2 text-rick-lightBlue"></i>
+                        <span>Grande SP e Região</span>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:w-1/2 flex justify-center lg:justify-end relative">
+                <div class="relative z-10 w-full max-w-lg transform hover:scale-105 transition duration-500">
+                     <div class="absolute inset-0 bg-rick-lightBlue rounded-full filter blur-3xl opacity-30 animate-pulse"></div>
+                    <img src="https://i.ibb.co/QjP1r8Vk/Logo-Transp.png" alt="Caminhão Rick Transportes" class="relative z-10 w-full h-auto drop-shadow-2xl rounded-xl border-4 border-white/20">
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" class="text-rick-bgLight fill-current"><path fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>
+        </div>
+    </section>
+
+    <section id="diferenciais" class="py-20 relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-black text-rick-darkBlue sm:text-4xl uppercase">Por que escolher a <span class="text-rick-lightBlue">Rick Transportes</span>?</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition duration-300 border-b-4 border-rick-lightBlue group transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-rick-lightBlue/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-rick-lightBlue transition">
+                        <i class="fas fa-stopwatch text-3xl text-rick-lightBlue group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-rick-darkBlue mb-3">Agilidade Garantida</h3>
+                    <p class="text-gray-600">Veículos prontos para atender sua demanda com rapidez, ideal para carretos e entregas urgentes na região.</p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition duration-300 border-b-4 border-rick-darkBlue group transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-rick-darkBlue/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-rick-darkBlue transition">
+                        <i class="fas fa-shield-alt text-3xl text-rick-darkBlue group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-rick-darkBlue mb-3">Segurança Total</h3>
+                    <p class="text-gray-600">Cuidado máximo no manuseio e transporte. Sua carga é tratada com zelo e profissionalismo.</p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition duration-300 border-b-4 border-rick-gray group transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-rick-gray/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-rick-gray transition">
+                        <i class="fas fa-map-marked-alt text-3xl text-rick-gray group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-rick-darkBlue mb-3">Rastreamento</h3>
+                    <p class="text-gray-600">Acompanhe o status do seu transporte em tempo real com transparência e tranquilidade.</p>
+                </div>
+
+                 <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition duration-300 border-b-4 border-rick-lightBlue group transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-rick-lightBlue/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-rick-lightBlue transition">
+                        <i class="fas fa-users-cog text-3xl text-rick-lightBlue group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-rick-darkBlue mb-3">Equipe Profissional</h3>
+                    <p class="text-gray-600">Motoristas e ajudantes experientes, treinados para oferecer o melhor atendimento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="py-20 bg-white relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-rick-lightBlue font-bold uppercase tracking-wider mb-2 block">Nossas Soluções</span>
+                <h2 class="text-3xl font-black text-rick-darkBlue sm:text-4xl uppercase">Serviços Personalizados</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 group">
+                    <div class="h-48 bg-rick-darkBlue flex items-center justify-center relative">
+                         <i class="fas fa-home text-6xl text-white group-hover:scale-110 transition duration-500"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-rick-darkBlue mb-4">Mudanças</h3>
+                        <p class="text-gray-600 mb-6">Serviço completo de mudança com desmontagem e embalagem cuidadosa.</p>
+                        <a href="https://wa.me/5511963692499" class="inline-flex items-center font-bold text-rick-lightBlue hover:text-rick-darkBlue transition">
+                            Solicitar Orçamento <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 group relative border-2 border-rick-lightBlue">
+                    <div class="h-48 bg-rick-lightBlue flex items-center justify-center relative">
+                        <i class="fas fa-truck-pickup text-6xl text-rick-darkBlue group-hover:scale-110 transition duration-500"></i>
+                    </div>
+                    <div class="p-8 text-center">
+                        <h3 class="text-2xl font-bold text-rick-darkBlue mb-4">Carretos Rápidos</h3>
+                        <a href="https://wa.me/5511963692499" class="inline-flex items-center font-bold text-rick-darkBlue bg-rick-glow px-4 py-2 rounded-lg transition">
+                            Solicitar Agora <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 group">
+                    <div class="h-48 bg-rick-darkBlue flex items-center justify-center relative">
+                        <i class="fas fa-shipping-fast text-6xl text-white group-hover:scale-110 transition duration-500"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-rick-darkBlue mb-4">Entregas Expressas</h3>
+                        <a href="https://wa.me/5511963692499" class="inline-flex items-center font-bold text-rick-lightBlue hover:text-rick-darkBlue transition">
+                            Solicitar Orçamento <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-rick-darkBlue text-gray-300 py-12" id="contato">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-truck-fast text-rick-lightBlue text-3xl mr-2"></i>
+                        <span class="font-black text-2xl text-white uppercase">Rick <span class="text-rick-lightBlue">Transportes</span></span>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6 border-b-2 border-rick-lightBlue pb-2 inline-block">Contato</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fab fa-whatsapp text-rick-lightBlue text-xl mr-3"></i>
+                            <a href="https://wa.me/5511963692499" class="hover:text-rick-lightBlue transition font-medium text-lg">(11) 96369-2499</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-sm">
+                <p>&copy; 2024 Rick Transportes. Logística com Agilidade e Segurança.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5511963692499" target="_blank" class="whatsapp-float bg-green-500 text-white h-16 w-16 rounded-full flex items-center justify-center text-4xl shadow-lg">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
